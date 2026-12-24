@@ -1,0 +1,9 @@
+# dsh-session-delete bundle patch.
+# One plugin row: host half registers POST /dsh-session-delete/api (moves the
+# session log + cache into ~/.dsh/storages/session-trash and detaches it from
+# the workspace registry); client half adds a danger item to the session
+# context menu.
+- insert:
+    - id: dsh-session-delete
+      name: "dsh-session-delete"
+      config: {}
